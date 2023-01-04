@@ -12,3 +12,8 @@ Full introduction for this script: [
 - Parking fees for player.
 - Custom key binds support.
 - Optimized performance (0.01ms in common, 0.05ms when close to vehicles).
+
+## Discord
+If you have any idea you want to tell me, you can reply in the FiveM forum or join my Discord server.
+
+https://discord.gg/3KKtpQT
