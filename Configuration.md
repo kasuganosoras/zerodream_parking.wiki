@@ -19,9 +19,9 @@ You can translate this script by adding a new language file in `locales` folder.
 ## framework
 Select which framework you are using
 
-| Value Type | Allow Value        | Default Value |
-|------------|--------------------|---------------|
-| String     | `standalone` `esx` | `standalone`  |
+| Value Type | Allow Value                          | Default Value |
+|------------|--------------------------------------|---------------|
+| String     | `standalone` `esx` `esx1.9` `qbcore` | `standalone`  |
 
 ## stopEngine
 Should the player stop the engine before parking cars?
